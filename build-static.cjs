@@ -1,0 +1,2 @@
+const fs=require('node:fs/promises'),path=require('node:path');
+(async()=>{const target=path.join(__dirname,'dist');await fs.rm(target,{recursive:true,force:true});await fs.cp(path.join(__dirname,'public'),target,{recursive:true});const p=path.join(target,'index.html');await fs.writeFile(p,(await fs.readFile(p,'utf8')).replace('data-theme="light"','data-theme="light" data-mode="snapshot"'));console.log('Separate saved-data site prepared in dist/');})();

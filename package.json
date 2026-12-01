@@ -1,0 +1,20 @@
+{
+  "name": "possession-analytics-2",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Independent POSSESSION analytics with a saved Firebase export and read-only refresh.",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test/*.test.cjs",
+    "build:hosted": "node build-hosted.cjs"
+  },
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "dependencies": {
+    "firebase": "13.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

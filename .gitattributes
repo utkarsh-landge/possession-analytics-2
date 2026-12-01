@@ -1,0 +1,2 @@
+# Generated Firebase browser bundle retains upstream template-string whitespace.
+docs/hosted-live.js -whitespace

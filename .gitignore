@@ -1,0 +1,15 @@
+node_modules/
+refresh-state.json
+Evidence/
+dist/
+*.zip
+*.tgz
+
+!public/beta-evidence.zip
+!docs/beta-evidence.zip
+
+.DS_Store
+.env
+.env.*
+.vercel/
+*.tmp
