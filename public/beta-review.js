@@ -33,7 +33,7 @@
       I1:{name:'Tutorial',change:'Non-blocking prompts follow the action.',fact:'57 / 155 Tutorial attempts abandoned',caption:'Different tutorial states; presentation comparison.'},
       I2:{name:'Timer',change:'Body-centered identity and earlier expiry warnings.',fact:'25 / 50 survey answers report an old-host attack',caption:'Matched room view. Stills show identity; the clip shows blinking.'},
       I3:{name:'Puzzles',change:'Clearer gate handles, room labels and floor contrast.',fact:'87 / 135 Warehouse attempts abandoned',caption:'Matched gate; presentation changed, unlock rules retained.'},
-      I4:{name:'Engineer',change:'A new Engineer cipher and vault interaction.',fact:'18 / 51 respondents did not notice the charge limit',caption:'Different stages. Gold vault is a staged native UI capture.'}
+      I4:{name:'Engineer',change:'A new Engineer cipher and vault interaction.',fact:'18 / 51 respondents did not notice the charge limit',caption:'Different stages. Actual possessed Engineer after opening and crossing a security gate.'}
     };
     let activeIssue=0;
     el('beta-facts').innerHTML='<span><strong>658</strong> attempts</span><span><strong>53</strong> responses</span><button id="beta-data-notes" class="plain-link">Data notes ↗</button>';
